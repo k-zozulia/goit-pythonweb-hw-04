@@ -1,0 +1,35 @@
+2025-08-25 15:35:19,965 - INFO - Source folder: C:\Users\Slava\Desktop\Newfolder(3)\goit-pythonweb-hw-04
+2025-08-25 15:35:19,965 - INFO - Destination folder: C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)
+2025-08-25 15:35:19,966 - INFO - Reading files from folder: C:\Users\Slava\Desktop\Newfolder(3)\goit-pythonweb-hw-04
+2025-08-25 15:35:19,980 - INFO - Found 29 files for processing
+2025-08-25 15:35:19,980 - INFO - Starting to copy 29 files...
+2025-08-25 15:35:19,996 - INFO - Copied: config -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:19,996 - INFO - Copied: HEAD -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,004 - INFO - Copied: pre-applypatch.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,005 - INFO - Copied: post-update.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,005 - INFO - Copied: description -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,005 - INFO - Copied: applypatch-msg.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,006 - INFO - Copied: commit-msg.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,007 - INFO - Copied: pre-commit.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,019 - INFO - Copied: pre-merge-commit.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,020 - INFO - Copied: fsmonitor-watchman.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,022 - INFO - Copied: pre-push.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,023 - INFO - Copied: pre-rebase.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,024 - INFO - Copied: update.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,024 - INFO - Copied: exclude -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,029 - INFO - Copied: index -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,029 - INFO - Copied: pre-receive.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,030 - INFO - Copied: prepare-commit-msg.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,031 - INFO - Copied: push-to-checkout.sample -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\sample
+2025-08-25 15:35:20,034 - INFO - Copied: main -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,035 - INFO - Copied: HEAD -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,036 - INFO - Copied: packed-refs -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,037 - INFO - Copied: pack-dd1c29739a727ef54b10a0d94852d99cb6214e32.pack -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\pack
+2025-08-25 15:35:20,037 - INFO - Copied: pack-dd1c29739a727ef54b10a0d94852d99cb6214e32.idx -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\idx
+2025-08-25 15:35:20,037 - INFO - Copied: file_sorter.py -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\py
+2025-08-25 15:35:20,038 - INFO - Copied: HEAD -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,038 - INFO - Copied: README.md -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\md
+2025-08-25 15:35:20,041 - INFO - Copied: HEAD -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,041 - INFO - Copied: main -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\no_extension
+2025-08-25 15:35:20,042 - INFO - Copied: file_sorter.log -> C:\Users\Slava\Desktop\Newfolder(3)\New folder (2)\log
+2025-08-25 15:35:20,042 - INFO - File processing completed!
